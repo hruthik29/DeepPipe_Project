@@ -99,7 +99,7 @@ The configured layer IDs are maintained in `city_configs.py`.
 
 ### Script
 
-`fecthdatabycities.py`
+`fetchdatabycities.py`
 
 The downloader:
 
@@ -414,7 +414,7 @@ Stormwater_Project/
 ├── README.md
 │
 ├── Data_Collection/
-│   ├── fecthdatabycities.py
+│   ├── fetchdatabycities.py
 │   └── city_configs.py
 │
 ├── Preprocessing/
@@ -475,7 +475,7 @@ with the appropriate ArcGIS REST service URLs and layer IDs.
 Run the data collection script:
 
 ``` bash
-python fecthdatabycities.py
+python fetchdatabycities.py
 ```
 
 Verify the download QA output.
